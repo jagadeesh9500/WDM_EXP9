@@ -1,6 +1,9 @@
-### EX9 Preprocessing on Twitter Data using Rapidminer
-### DATE: 
-### AIM: To implement preprocessing technique on Twitter Data using Rapidminer
+## EX9 Preprocessing on Twitter Data using Rapidminer
+### NAME: JAGADEESH P
+### REG NO: 212223230083
+### DATE: 07.12.2026
+### AIM: 
+To implement preprocessing technique on Twitter Data using Rapidminer
 ### Description: 
 <div align = "justify">
 RapidMiner provides data mining and machine learning procedures including: data loading and transformation (ETL), data preprocessing and visualization, 
@@ -26,5 +29,8 @@ for this purpose.
 
 
 ### Output:
-
+![alt text](image.png)
+![alt text](image-1.png)
+![alt text](image-2.png)
 ### Result:
+Thus, the preprocessing technique on Twitter Data using Rapidminer was implemented successfully.
